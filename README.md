@@ -3,7 +3,7 @@
 **`Python Developer`**
 
 
-My name is Gabriel de Souza, and I’m a Python Developer focused on backend development, automation, AI, and data processing. I work with FastAPI, REST APIs, async programming, Docker, Linux, AWS, Selenium, web scraping, Pandas, NumPy, ETL pipelines, and AI-powered solutions using Python in real-world applications.
+My name is Gabriel, and I’m a Python Developer focused on backend development, automation, AI, and data processing. I work with FastAPI, REST APIs, async programming, Docker, Linux, AWS, Selenium, web scraping, Pandas, NumPy, ETL pipelines, and AI-powered solutions using Python in real-world applications.
 
 I specialize in building scalable backend services, system integrations, high-performance automation, and intelligent features powered by AI. I hold certifications in FastAPI, SQL/NoSQL, AWS Cloud, Docker, Linux, Design Patterns, and Concurrent/Asynchronous Programming.
 
