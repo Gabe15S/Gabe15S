@@ -11,7 +11,7 @@ I specialize in building scalable backend services, system integrations, high-pe
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Languages and Technologies
 
 <p>
   <img 
@@ -36,7 +36,7 @@ I specialize in building scalable backend services, system integrations, high-pe
       alt="AWS"
       title="AWS"
       width="30px"
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
   />
     <img 
       alt="Docker"
@@ -60,7 +60,8 @@ I specialize in building scalable backend services, system integrations, high-pe
       alt="Github"
       title="Github"
       width="30px"
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+      style="filter: invert(1);"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg"
   />
     <img 
       alt="Pandas"
@@ -113,12 +114,14 @@ I specialize in building scalable backend services, system integrations, high-pe
     <img 
       alt="Django"
       title="Django"
+      style="filter: invert(1);"
       width="30px"
       src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg"
   />    
     <img 
       alt="Flask"
       title="Flask"
+      style="filter: invert(1);"
       width="30px"
       src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg"
   />    
@@ -140,28 +143,4 @@ I specialize in building scalable backend services, system integrations, high-pe
       width="30px"
       src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
   />
-</p>
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=gabe15s&show_icons=true&theme=tokyonight&include_all_commits=true&locale=eng" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabe15s&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
 </p>
